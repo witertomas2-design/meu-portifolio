@@ -1,0 +1,18 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        gap: 12px;
+    }
+    nav ul a {
+        font-size: 13px;
+    }
+
+}
